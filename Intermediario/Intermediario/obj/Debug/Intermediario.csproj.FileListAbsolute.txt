@@ -1,0 +1,10 @@
+C:\Oscar\yovas\Intermediario\Intermediario\Intermediario\obj\Debug\Intermediario.csproj.AssemblyReference.cache
+C:\Oscar\yovas\Intermediario\Intermediario\Intermediario\obj\Debug\Intermediario.Properties.Resources.resources
+C:\Oscar\yovas\Intermediario\Intermediario\Intermediario\obj\Debug\Intermediario.csproj.GenerateResource.cache
+C:\Oscar\yovas\Intermediario\Intermediario\Intermediario\obj\Debug\Intermediario.csproj.CoreCompileInputs.cache
+C:\Oscar\yovas\Intermediario\Intermediario\Intermediario\bin\Debug\Intermediario.exe.config
+C:\Oscar\yovas\Intermediario\Intermediario\Intermediario\bin\Debug\Intermediario.exe
+C:\Oscar\yovas\Intermediario\Intermediario\Intermediario\bin\Debug\Intermediario.pdb
+C:\Oscar\yovas\Intermediario\Intermediario\Intermediario\obj\Debug\Intermediario.exe
+C:\Oscar\yovas\Intermediario\Intermediario\Intermediario\obj\Debug\Intermediario.pdb
+C:\Oscar\yovas\Intermediario\Intermediario\Intermediario\obj\Debug\Intermediario.Form1.resources
